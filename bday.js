@@ -360,7 +360,7 @@
       '<path d="M116 108 Q130 124 144 108 Q130 114 116 108 Z" fill="#c8344f" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>' +
     "</svg>";
 
-  var hbText = "happy 27th birthday!";
+  var hbText = "happy 27th BEE day!";
   var hbHtml = hbText.split("").map(function (c, i) {
     return c === " " ? " " : '<span style="animation-delay:' + (i * 0.05).toFixed(2) + "s," + (0.6 + i * 0.07).toFixed(2) + 's">' + c + "</span>";
   }).join("");
