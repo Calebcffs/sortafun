@@ -238,14 +238,19 @@
     "do not panic. do panic.",
     "the bees know what day it is",
     "she's here.",
-    "warning: crown overflow"
+    "warning: crown overflow",
+    "C:/HIVE/QUEEN.EXE has been found",
+    "bee count: 1, 2, 27, 270, 2700",
+    "please stand by. the bees are busy",
+    "error: too much birthday",
+    "she's coming home"
   ];
 
   var scan = document.createElement("div"); scan.className = "bd-scan";
   var popped = [], bars = [];
 
   function glitch(done) {
-    var t0 = performance.now(), DUR = 4300, popAt = 1300, popI = 0;
+    var t0 = performance.now(), DUR = 7500, popAt = 1800, popI = 0;
     document.body.appendChild(scan);
     function tick() {
       var t = performance.now() - t0, k = Math.min(1, t / DUR);
@@ -297,7 +302,7 @@
         p.style.left = px + "px"; p.style.top = py + "px";
         p.style.transform = "rotate(" + (Math.random() * 6 - 3) + "deg)";
         document.body.appendChild(p); popped.push(p);
-        popAt = t + 520 - k * 330;
+        popAt = t + 640 - k * 420;
       }
       glitchSound();
 
